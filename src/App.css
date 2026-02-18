@@ -1,0 +1,118 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1in;
+  padding-bottom: 60px; /* space at the bottom */
+  font-family: Arial, sans-serif;
+  background-color: white; /* light pink */
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  margin-bottom: 40px; /* space below line before sub-tabs */
+  border-bottom: 2px solid #ffb74d; /* the horizontal line */
+  padding-bottom: 16px; /* space between tabs and line */
+}
+
+.container h1 {
+  color: #ff9e80; /* cherry-red to match tabs */
+  font-size: 1.5rem; /* optional: larger header */
+  margin-bottom: 20px; /* spacing between header and tabs */
+  text-align: center;
+}
+
+.tab {
+  background-color: #ff9e80; /* cherry red */
+  color: white;
+  border: none;
+  padding: 16px 32px; /* bigger padding */
+  font-size: 20px; /* larger text */
+  font-weight: 600; /* bolder text */
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab:hover {
+  background-color: #ff6f61;
+  transform: translateY(-2px);
+}
+
+.tab.active {
+  background-color: #ff6b81;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transform: translateY(-2px);
+}
+.sub-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(100px, 1fr)); /* 3 per row */
+  gap: 12px; /* spacing between buttons */
+  margin-top: 40px; /* space below top-level tabs */
+  margin-bottom: 20px;
+  justify-items: center; /* center buttons in each column */
+}
+
+/* Second-level subcategory buttons */
+.sub-tab {
+  background-color: #ff9e80;
+  color: white;
+  border: none;
+  padding: 12px 28px; /* bigger padding */
+  font-size: 18px; /* larger text */
+  font-weight: 600; /* bolder text */
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-left: 20px; /* indent for hierarchy */
+}
+
+.sub-tab:hover {
+  background-color: #ff6f61;
+  transform: translateY(-1px);
+}
+
+.sub-tab.active {
+  background-color: #ff6b81;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+  transform: translateY(-1px);
+}
+
+/* Active tab */
+.active {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Content area */
+.content {
+  margin-top: 40px;
+}
+
+.sub-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* Book card styling */
+.book-card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 12px 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  font-size: 16px;
+  text-align: center;
+  cursor: default;
+  transition: transform 0.2s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-2px);
+}
