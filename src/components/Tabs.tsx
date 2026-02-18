@@ -8,14 +8,6 @@ export default function Tabs() {
   const [activeTab, setActiveTab] = useState<Tab>("Genre");
   const [activeSub, setActiveSub] = useState<string | null>(null);
 
-  const groupBy = (key: keyof Book) => {
-    return books.reduce((acc: Record<string, Book[]>, book) => {
-      const k = book[key];
-      if (!acc[k]) acc[k] = [];
-      return acc;
-    }, {});
-  };
-
   // Determine subcategories per tab
   const subCategoryOrder: Record<Tab, string[]> = {
     Genre: [
