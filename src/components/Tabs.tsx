@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { books, type Book } from "../data/books";
+import { books } from "../data/books";
 import BookCard from "./BookCard";
 
 type Tab = "Genre" | "Era" | "Length";
